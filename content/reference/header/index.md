@@ -17,8 +17,15 @@ Assistant Professor, CERGE-EI
 
 ## [Christian Ochsner](https://sites.google.com/site/chrochsner/)
 
-Assistant Professor, CERGE-EI; Research Associate at SIAW - University of
-St. Gallen
+Associate Professor, CERGE-EI
+
+## [Jan Fidrmuc](http://www.fidrmuc.net/)
+
+Professor at Lille Économie et Management, Université de Lille
+
+## [Josef Montag](https://josefmontag.github.io/)
+
+Associate Professor, Department of Economics, Faculty of Law, Charles University
 
 
 
